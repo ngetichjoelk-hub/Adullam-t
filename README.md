@@ -1,2 +1,2 @@
-# Adullam-t
+# Adullam ministries
 Church reference 
